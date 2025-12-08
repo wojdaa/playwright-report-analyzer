@@ -1,0 +1,120 @@
+name,status,duration,classname
+Checkout Flow - Accessibility Tests › cart page should not have accessibility issues @accessibility,skipped,0.0,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › checkout step one should have accessible form fields @accessibility,passed,6.82,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › checkout form should support keyboard navigation @accessibility,skipped,0.0,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › checkout overview should not have accessibility issues @accessibility,skipped,0.0,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › checkout complete page should be accessible @accessibility,skipped,0.0,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › error messages should be accessible @accessibility,skipped,0.0,accessibility\checkout-accessibility.spec.ts
+Checkout Flow - Accessibility Tests › cancel buttons should be keyboard accessible @accessibility,passed,6.06,accessibility\checkout-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility,skipped,0.0,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should have accessible product images @accessibility,passed,6.93,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should have proper heading hierarchy @accessibility,passed,6.934,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should support keyboard navigation for product actions @accessibility,passed,1.949,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should have accessible sorting dropdown @accessibility,skipped,0.0,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should have accessible navigation menu @accessibility,skipped,0.0,accessibility\inventory-accessibility.spec.ts
+Inventory Page - Accessibility Tests › should meet WCAG 2.1 Level AA standards @accessibility,skipped,0.0,accessibility\inventory-accessibility.spec.ts
+Navigation and Focus Management › shopping cart badge should be keyboard accessible @accessibility,skipped,0.0,accessibility\keyboard-navigation.spec.ts
+Navigation and Focus Management › all buttons should be keyboard accessible @accessibility,skipped,0.0,accessibility\keyboard-navigation.spec.ts
+Navigation and Focus Management › focus should be visible on all interactive elements @accessibility,skipped,0.0,accessibility\keyboard-navigation.spec.ts
+Navigation and Focus Management › navigation menu should be keyboard accessible @accessibility,skipped,0.0,accessibility\keyboard-navigation.spec.ts
+Navigation and Focus Management › sort dropdown should be keyboard operable @accessibility,passed,3.876,accessibility\keyboard-navigation.spec.ts
+Login Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility,skipped,0.0,accessibility\login-accessibility.spec.ts
+Login Page - Accessibility Tests › should have proper form labels @accessibility,passed,3.988,accessibility\login-accessibility.spec.ts
+Login Page - Accessibility Tests › should support keyboard navigation @accessibility,passed,3.654,accessibility\login-accessibility.spec.ts
+Login Page - Accessibility Tests › should have accessible error messages @accessibility,skipped,0.0,accessibility\login-accessibility.spec.ts
+Login Page - Accessibility Tests › should have sufficient color contrast @accessibility,passed,3.229,accessibility\login-accessibility.spec.ts
+Product Detail Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility,skipped,0.0,accessibility\product-detail-accessibility.spec.ts
+Product Detail Page - Accessibility Tests › should have accessible product image @accessibility,passed,4.719,accessibility\product-detail-accessibility.spec.ts
+Product Detail Page - Accessibility Tests › back button should be keyboard accessible @accessibility,passed,2.008,accessibility\product-detail-accessibility.spec.ts
+Product Detail Page - Accessibility Tests › add to cart button should be keyboard accessible @accessibility,passed,3.0,accessibility\product-detail-accessibility.spec.ts
+Product Detail Page - Accessibility Tests › should meet color contrast requirements @accessibility,passed,3.506,accessibility\product-detail-accessibility.spec.ts
+Reqres API test › GET /users returns a list of users @api @regression,passed,0.339,api\reqres.api.spec.ts
+Reqres API test › POST /users creates a new user @api @regression,passed,0.16,api\reqres.api.spec.ts
+Reqres API test › POST /login fails with missing password @api @regression,passed,0.105,api\reqres.api.spec.ts
+Authentication & User Management › Clear Error Message @regression,passed,2.256,e2e\authentication\clear-error-message.spec.ts
+Authentication & User Management › Login Attempt - Locked Out User @regression,passed,1.791,e2e\authentication\locked-out-user.spec.ts
+Authentication & User Management › Login with Empty Credentials @regression,passed,1.67,e2e\authentication\login-validations.spec.ts
+Authentication & User Management › Login with Invalid Username @regression,passed,1.608,e2e\authentication\login-validations.spec.ts
+Authentication & User Management › Login with Invalid Password @regression,passed,6.51,e2e\authentication\login-validations.spec.ts
+Authentication & User Management › Successful Logout @smoke @regression,passed,2.29,e2e\authentication\logout.spec.ts
+Authentication & User Management › Successful Login - Standard User @smoke @regression,passed,1.952,e2e\authentication\successful-login-standard-user.spec.ts
+Checkout Process › Cancel Checkout - Step One @regression,passed,2.037,e2e\checkout\cancel-checkout.spec.ts
+Checkout Process › Cancel Checkout - Step Two @regression,passed,2.539,e2e\checkout\cancel-checkout.spec.ts
+Checkout Process › Return Home After Successful Order @regression,passed,2.327,e2e\checkout\cancel-checkout.spec.ts
+Checkout Process › Checkout Validation - Empty First Name @regression,passed,2.217,e2e\checkout\checkout-validations.spec.ts
+Checkout Process › Checkout Validation - Empty Last Name @regression,passed,7.979,e2e\checkout\checkout-validations.spec.ts
+Checkout Process › Checkout Validation - Empty Postal Code @regression,passed,8.126,e2e\checkout\checkout-validations.spec.ts
+Checkout Process › Checkout Validation - All Fields Empty @regression,passed,2.445,e2e\checkout\checkout-validations.spec.ts
+Checkout Process › Complete Checkout Flow - Single Item @smoke @regression,passed,2.89,e2e\checkout\complete-checkout.spec.ts
+Checkout Process › Complete Checkout Flow - Multiple Items @regression,passed,4.372,e2e\checkout\complete-checkout.spec.ts
+Navigation & Menu › Open Hamburger Menu @regression,passed,3.253,e2e\navigation\menu-navigation.spec.ts
+Navigation & Menu › Close Hamburger Menu @regression,passed,4.276,e2e\navigation\menu-navigation.spec.ts
+Navigation & Menu › Navigate via All Items Link @regression,passed,3.715,e2e\navigation\menu-navigation.spec.ts
+Navigation & Menu › Reset App State,skipped,0.0,e2e\navigation\menu-navigation.spec.ts
+Navigation & Menu › Social Media Links - Twitter @regression,skipped,0.0,e2e\navigation\social-links.spec.ts
+Navigation & Menu › Social Media Links - Facebook @regression,passed,6.601,e2e\navigation\social-links.spec.ts
+Navigation & Menu › Social Media Links - LinkedIn @regression,passed,8.406,e2e\navigation\social-links.spec.ts
+Performance Glitch User Scenarios › Performance User - Login Delay @regression,passed,9.598,e2e\performance-user\performance-user.spec.ts
+Performance Glitch User Scenarios › Performance User - Page Load Times @regression,passed,14.162,e2e\performance-user\performance-user.spec.ts
+Performance Glitch User Scenarios › Performance User - Add to Cart Delay @regression,passed,8.556,e2e\performance-user\performance-user.spec.ts
+Problem User Scenarios › Problem User - Wrong Product Images @regression,passed,1.487,e2e\problem-user\problem-user.spec.ts
+Problem User Scenarios › Problem User - Add to Cart Functionality @regression,passed,2.123,e2e\problem-user\problem-user.spec.ts
+Problem User Scenarios › Problem User - Checkout Flow,skipped,0.0,e2e\problem-user\problem-user.spec.ts
+Product Browsing & Navigation › View Product Details @regression,passed,2.185,e2e\product-browsing\product-details.spec.ts
+Product Browsing & Navigation › Return to Product List from Detail Page @regression,passed,2.22,e2e\product-browsing\product-details.spec.ts
+Product Browsing & Navigation › Product Sorting - Name A to Z @regression,passed,2.127,e2e\product-browsing\sorting.spec.ts
+Product Browsing & Navigation › Product Sorting - Name Z to A @regression,passed,2.454,e2e\product-browsing\sorting.spec.ts
+Product Browsing & Navigation › Product Sorting - Price Low to High @regression,passed,2.434,e2e\product-browsing\sorting.spec.ts
+Product Browsing & Navigation › Product Sorting - Price High to Low @regression,passed,3.118,e2e\product-browsing\sorting.spec.ts
+Product Browsing & Navigation › Sorting Persistence,skipped,0.0,e2e\product-browsing\sorting.spec.ts
+Product Browsing & Navigation › View Product Inventory @smoke @regression,passed,2.808,e2e\product-browsing\view-inventory.spec.ts
+Shopping Cart Management › Add Single Item to Cart from Inventory @smoke @regression,passed,2.8,e2e\shopping-cart\add-remove-items.spec.ts
+Shopping Cart Management › Add Multiple Items to Cart @regression,passed,2.785,e2e\shopping-cart\add-remove-items.spec.ts
+Shopping Cart Management › Remove Item from Cart on Inventory Page @regression,passed,3.104,e2e\shopping-cart\add-remove-items.spec.ts
+Shopping Cart Management › View Shopping Cart @regression,passed,3.313,e2e\shopping-cart\cart-page.spec.ts
+Shopping Cart Management › Empty Cart State @regression,passed,2.943,e2e\shopping-cart\cart-page.spec.ts
+Shopping Cart Management › Remove Item from Cart Page @regression,passed,2.996,e2e\shopping-cart\cart-page.spec.ts
+Shopping Cart Management › Continue Shopping from Cart @regression,passed,2.811,e2e\shopping-cart\cart-page.spec.ts
+Shopping Cart Management › Navigate to Cart via Product Link @regression,passed,3.224,e2e\shopping-cart\cart-page.spec.ts
+Shopping Cart Management › Add Item from Product Detail Page @regression,passed,3.192,e2e\shopping-cart\product-detail-cart.spec.ts
+Shopping Cart Management › Remove Item from Product Detail Page @regression,passed,3.34,e2e\shopping-cart\product-detail-cart.spec.ts
+Network resilience - inventory maintenance › shows maintenance page when inventory is under maintenance @network @regression,passed,0.931,network\inventory-maintenance.spec.ts
+Network Error Handling › handles inventory API failure gracefully with error message and fallback @network @error-handling @regression,passed,3.509,network\network-mocking.spec.ts
+Network Error Handling › shows custom error banner when critical API fails @network @error-handling @regression,passed,3.097,network\network-mocking.spec.ts
+Broken Access Control › Direct URL Access Without Authentication - Inventory @security,passed,1.974,security\access-control.spec.ts
+Broken Access Control › Cart Access Without Authentication @security,passed,1.881,security\access-control.spec.ts
+Broken Access Control › Checkout Access Without Authentication @security,passed,1.902,security\access-control.spec.ts
+Broken Access Control › Session Cookie Manipulation @security,passed,2.335,security\access-control.spec.ts
+Broken Access Control › Horizontal Privilege Escalation @security,passed,2.564,security\access-control.spec.ts
+Authentication Security › Autocomplete Attribute Check @security,passed,1.986,security\authentication-security.spec.ts
+Authentication Security › Password Field Type Check @security,passed,1.587,security\authentication-security.spec.ts
+Authentication Security › Form Method Security @security,passed,2.62,security\authentication-security.spec.ts
+Authentication Security › Brute Force Protection @security,passed,6.77,security\authentication-security.spec.ts
+Authentication Security › Maximum Length Validation - Login Fields @security,passed,2.414,security\authentication-security.spec.ts
+Input Validation › Special Characters in Checkout Fields @security,passed,3.329,security\input-validation.spec.ts
+Input Validation › Empty String and Whitespace Validation @security,passed,2.642,security\input-validation.spec.ts
+Input Validation › Null Byte Injection @security,passed,3.785,security\input-validation.spec.ts
+Input Validation › Very Long Input Strings in Checkout @security,passed,3.789,security\input-validation.spec.ts
+Security Misconfiguration › HTTPS Enforcement @security,passed,2.486,security\security-misconfiguration.spec.ts
+Security Misconfiguration › Security Headers Check @security,passed,2.919,security\security-misconfiguration.spec.ts
+Security Misconfiguration › Cookie Security Attributes @security,passed,3.114,security\security-misconfiguration.spec.ts
+Security Misconfiguration › Error Message Information Disclosure @security,passed,1.58,security\security-misconfiguration.spec.ts
+Security Misconfiguration › Client-Side Credential Exposure @security,passed,1.825,security\security-misconfiguration.spec.ts
+Session Management › Session Fixation @security,passed,6.406,security\session-management.spec.ts
+Session Management › Logout Session Termination @security,passed,3.59,security\session-management.spec.ts
+Session Management › Concurrent Session Handling @security,passed,6.018,security\session-management.spec.ts
+SQL Injection Testing › SQL Injection in Login Form - Username Field @security,passed,1.935,security\sql-injection.spec.ts
+SQL Injection Testing › SQL Injection with UNION Attack @security,passed,3.259,security\sql-injection.spec.ts
+SQL Injection Testing › SQL Injection with Comment Sequences @security,passed,2.213,security\sql-injection.spec.ts
+SQL Injection Testing › SQL Injection with Semicolon and DROP TABLE @security,passed,2.174,security\sql-injection.spec.ts
+Cross-Site Scripting (XSS) Testing › Reflected XSS in Login Form @security,passed,2.462,security\xss-testing.spec.ts
+Cross-Site Scripting (XSS) Testing › XSS with Image Tag in Login @security,passed,2.863,security\xss-testing.spec.ts
+Cross-Site Scripting (XSS) Testing › XSS in Checkout Form - First Name @security,passed,2.891,security\xss-testing.spec.ts
+Cross-Site Scripting (XSS) Testing › XSS with Event Handlers in Checkout @security,passed,2.577,security\xss-testing.spec.ts
+Seed Test › should successfully login and view inventory @smoke,passed,2.174,seed.spec.ts
+SEO Basic Tests › Login Page SEO Metadata,passed,6.259,seo\seo-basic-metadata.spec.ts
+SEO Basic Tests › Inventory Page SEO Metadata @seo,passed,6.743,seo\seo-basic-metadata.spec.ts
+SEO Basic Tests › Cart Page SEO Metadata Consistency @seo,passed,1.068,seo\seo-basic-metadata.spec.ts
+Visual Testing › Desktop View (1920x1080) @visual,passed,4.852,visual\desktop-view.spec.ts
+Visual Testing › Mobile View (375x667 - iPhone SE) @visual,passed,3.78,visual\mobile-view.spec.ts
+Visual Testing › Tablet View (768x1024) @visual,passed,2.771,visual\tablet-view.spec.ts

@@ -1,0 +1,451 @@
+<testsuites id="" name="" tests="119" failures="0" skipped="20" errors="0" time="92.411394">
+<testsuite name="accessibility\checkout-accessibility.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="7" failures="0" skipped="5" time="12.88" errors="0">
+<testcase name="Checkout Flow - Accessibility Tests › cart page should not have accessibility issues @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › checkout step one should have accessible form fields @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="6.82">
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › checkout form should support keyboard navigation @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › checkout overview should not have accessibility issues @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › checkout complete page should be accessible @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › error messages should be accessible @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Checkout Flow - Accessibility Tests › cancel buttons should be keyboard accessible @accessibility" classname="accessibility\checkout-accessibility.spec.ts" time="6.06">
+</testcase>
+</testsuite>
+<testsuite name="accessibility\inventory-accessibility.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="7" failures="0" skipped="4" time="15.813" errors="0">
+<testcase name="Inventory Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should have accessible product images @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="6.93">
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should have proper heading hierarchy @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="6.934">
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should support keyboard navigation for product actions @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="1.949">
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should have accessible sorting dropdown @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should have accessible navigation menu @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Inventory Page - Accessibility Tests › should meet WCAG 2.1 Level AA standards @accessibility" classname="accessibility\inventory-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="accessibility\keyboard-navigation.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="4" time="3.876" errors="0">
+<testcase name="Navigation and Focus Management › shopping cart badge should be keyboard accessible @accessibility" classname="accessibility\keyboard-navigation.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Navigation and Focus Management › all buttons should be keyboard accessible @accessibility" classname="accessibility\keyboard-navigation.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Navigation and Focus Management › focus should be visible on all interactive elements @accessibility" classname="accessibility\keyboard-navigation.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Navigation and Focus Management › navigation menu should be keyboard accessible @accessibility" classname="accessibility\keyboard-navigation.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Navigation and Focus Management › sort dropdown should be keyboard operable @accessibility" classname="accessibility\keyboard-navigation.spec.ts" time="3.876">
+</testcase>
+</testsuite>
+<testsuite name="accessibility\login-accessibility.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="2" time="10.871" errors="0">
+<testcase name="Login Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility" classname="accessibility\login-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Login Page - Accessibility Tests › should have proper form labels @accessibility" classname="accessibility\login-accessibility.spec.ts" time="3.988">
+</testcase>
+<testcase name="Login Page - Accessibility Tests › should support keyboard navigation @accessibility" classname="accessibility\login-accessibility.spec.ts" time="3.654">
+</testcase>
+<testcase name="Login Page - Accessibility Tests › should have accessible error messages @accessibility" classname="accessibility\login-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Login Page - Accessibility Tests › should have sufficient color contrast @accessibility" classname="accessibility\login-accessibility.spec.ts" time="3.229">
+</testcase>
+</testsuite>
+<testsuite name="accessibility\product-detail-accessibility.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="1" time="13.233" errors="0">
+<testcase name="Product Detail Page - Accessibility Tests › should not have any automatically detectable accessibility issues @accessibility" classname="accessibility\product-detail-accessibility.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Product Detail Page - Accessibility Tests › should have accessible product image @accessibility" classname="accessibility\product-detail-accessibility.spec.ts" time="4.719">
+</testcase>
+<testcase name="Product Detail Page - Accessibility Tests › back button should be keyboard accessible @accessibility" classname="accessibility\product-detail-accessibility.spec.ts" time="2.008">
+</testcase>
+<testcase name="Product Detail Page - Accessibility Tests › add to cart button should be keyboard accessible @accessibility" classname="accessibility\product-detail-accessibility.spec.ts" time="3">
+</testcase>
+<testcase name="Product Detail Page - Accessibility Tests › should meet color contrast requirements @accessibility" classname="accessibility\product-detail-accessibility.spec.ts" time="3.506">
+</testcase>
+</testsuite>
+<testsuite name="api\reqres.api.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="0.604" errors="0">
+<testcase name="Reqres API test › GET /users returns a list of users @api @regression" classname="api\reqres.api.spec.ts" time="0.339">
+<system-out>
+<![CDATA[GET /users STATUS: [33m200[39m
+GET /users URL: https://reqres.in/api/users?page=2
+]]>
+</system-out>
+</testcase>
+<testcase name="Reqres API test › POST /users creates a new user @api @regression" classname="api\reqres.api.spec.ts" time="0.16">
+<system-out>
+<![CDATA[POST /users STATUS: [33m201[39m
+POST /users URL: https://reqres.in/api/users
+]]>
+</system-out>
+</testcase>
+<testcase name="Reqres API test › POST /login fails with missing password @api @regression" classname="api\reqres.api.spec.ts" time="0.105">
+<system-out>
+<![CDATA[POST /login STATUS: [33m400[39m
+POST /login URL: https://reqres.in/api/login
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\clear-error-message.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.256" errors="0">
+<testcase name="Authentication &amp; User Management › Clear Error Message @regression" classname="e2e\authentication\clear-error-message.spec.ts" time="2.256">
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\locked-out-user.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.791" errors="0">
+<testcase name="Authentication &amp; User Management › Login Attempt - Locked Out User @regression" classname="e2e\authentication\locked-out-user.spec.ts" time="1.791">
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\login-validations.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="9.788" errors="0">
+<testcase name="Authentication &amp; User Management › Login with Empty Credentials @regression" classname="e2e\authentication\login-validations.spec.ts" time="1.67">
+</testcase>
+<testcase name="Authentication &amp; User Management › Login with Invalid Username @regression" classname="e2e\authentication\login-validations.spec.ts" time="1.608">
+</testcase>
+<testcase name="Authentication &amp; User Management › Login with Invalid Password @regression" classname="e2e\authentication\login-validations.spec.ts" time="6.51">
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\logout.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.29" errors="0">
+<testcase name="Authentication &amp; User Management › Successful Logout @smoke @regression" classname="e2e\authentication\logout.spec.ts" time="2.29">
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\successful-login-standard-user.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.952" errors="0">
+<testcase name="Authentication &amp; User Management › Successful Login - Standard User @smoke @regression" classname="e2e\authentication\successful-login-standard-user.spec.ts" time="1.952">
+</testcase>
+</testsuite>
+<testsuite name="e2e\checkout\cancel-checkout.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="6.903" errors="0">
+<testcase name="Checkout Process › Cancel Checkout - Step One @regression" classname="e2e\checkout\cancel-checkout.spec.ts" time="2.037">
+</testcase>
+<testcase name="Checkout Process › Cancel Checkout - Step Two @regression" classname="e2e\checkout\cancel-checkout.spec.ts" time="2.539">
+</testcase>
+<testcase name="Checkout Process › Return Home After Successful Order @regression" classname="e2e\checkout\cancel-checkout.spec.ts" time="2.327">
+</testcase>
+</testsuite>
+<testsuite name="e2e\checkout\checkout-validations.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="4" failures="0" skipped="0" time="20.767" errors="0">
+<testcase name="Checkout Process › Checkout Validation - Empty First Name @regression" classname="e2e\checkout\checkout-validations.spec.ts" time="2.217">
+</testcase>
+<testcase name="Checkout Process › Checkout Validation - Empty Last Name @regression" classname="e2e\checkout\checkout-validations.spec.ts" time="7.979">
+</testcase>
+<testcase name="Checkout Process › Checkout Validation - Empty Postal Code @regression" classname="e2e\checkout\checkout-validations.spec.ts" time="8.126">
+</testcase>
+<testcase name="Checkout Process › Checkout Validation - All Fields Empty @regression" classname="e2e\checkout\checkout-validations.spec.ts" time="2.445">
+</testcase>
+</testsuite>
+<testsuite name="e2e\checkout\complete-checkout.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="2" failures="0" skipped="0" time="7.262" errors="0">
+<testcase name="Checkout Process › Complete Checkout Flow - Single Item @smoke @regression" classname="e2e\checkout\complete-checkout.spec.ts" time="2.89">
+</testcase>
+<testcase name="Checkout Process › Complete Checkout Flow - Multiple Items @regression" classname="e2e\checkout\complete-checkout.spec.ts" time="4.372">
+</testcase>
+</testsuite>
+<testsuite name="e2e\navigation\menu-navigation.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="4" failures="0" skipped="1" time="11.244" errors="0">
+<testcase name="Navigation &amp; Menu › Open Hamburger Menu @regression" classname="e2e\navigation\menu-navigation.spec.ts" time="3.253">
+</testcase>
+<testcase name="Navigation &amp; Menu › Close Hamburger Menu @regression" classname="e2e\navigation\menu-navigation.spec.ts" time="4.276">
+</testcase>
+<testcase name="Navigation &amp; Menu › Navigate via All Items Link @regression" classname="e2e\navigation\menu-navigation.spec.ts" time="3.715">
+</testcase>
+<testcase name="Navigation &amp; Menu › Reset App State" classname="e2e\navigation\menu-navigation.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="e2e\navigation\social-links.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="1" time="15.007" errors="0">
+<testcase name="Navigation &amp; Menu › Social Media Links - Twitter @regression" classname="e2e\navigation\social-links.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Navigation &amp; Menu › Social Media Links - Facebook @regression" classname="e2e\navigation\social-links.spec.ts" time="6.601">
+</testcase>
+<testcase name="Navigation &amp; Menu › Social Media Links - LinkedIn @regression" classname="e2e\navigation\social-links.spec.ts" time="8.406">
+</testcase>
+</testsuite>
+<testsuite name="e2e\performance-user\performance-user.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="32.316" errors="0">
+<testcase name="Performance Glitch User Scenarios › Performance User - Login Delay @regression" classname="e2e\performance-user\performance-user.spec.ts" time="9.598">
+</testcase>
+<testcase name="Performance Glitch User Scenarios › Performance User - Page Load Times @regression" classname="e2e\performance-user\performance-user.spec.ts" time="14.162">
+</testcase>
+<testcase name="Performance Glitch User Scenarios › Performance User - Add to Cart Delay @regression" classname="e2e\performance-user\performance-user.spec.ts" time="8.556">
+</testcase>
+</testsuite>
+<testsuite name="e2e\problem-user\problem-user.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="1" time="3.61" errors="0">
+<testcase name="Problem User Scenarios › Problem User - Wrong Product Images @regression" classname="e2e\problem-user\problem-user.spec.ts" time="1.487">
+</testcase>
+<testcase name="Problem User Scenarios › Problem User - Add to Cart Functionality @regression" classname="e2e\problem-user\problem-user.spec.ts" time="2.123">
+</testcase>
+<testcase name="Problem User Scenarios › Problem User - Checkout Flow" classname="e2e\problem-user\problem-user.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="e2e\product-browsing\product-details.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="2" failures="0" skipped="0" time="4.405" errors="0">
+<testcase name="Product Browsing &amp; Navigation › View Product Details @regression" classname="e2e\product-browsing\product-details.spec.ts" time="2.185">
+</testcase>
+<testcase name="Product Browsing &amp; Navigation › Return to Product List from Detail Page @regression" classname="e2e\product-browsing\product-details.spec.ts" time="2.22">
+</testcase>
+</testsuite>
+<testsuite name="e2e\product-browsing\sorting.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="1" time="10.133" errors="0">
+<testcase name="Product Browsing &amp; Navigation › Product Sorting - Name A to Z @regression" classname="e2e\product-browsing\sorting.spec.ts" time="2.127">
+</testcase>
+<testcase name="Product Browsing &amp; Navigation › Product Sorting - Name Z to A @regression" classname="e2e\product-browsing\sorting.spec.ts" time="2.454">
+</testcase>
+<testcase name="Product Browsing &amp; Navigation › Product Sorting - Price Low to High @regression" classname="e2e\product-browsing\sorting.spec.ts" time="2.434">
+</testcase>
+<testcase name="Product Browsing &amp; Navigation › Product Sorting - Price High to Low @regression" classname="e2e\product-browsing\sorting.spec.ts" time="3.118">
+</testcase>
+<testcase name="Product Browsing &amp; Navigation › Sorting Persistence" classname="e2e\product-browsing\sorting.spec.ts" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="e2e\product-browsing\view-inventory.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.808" errors="0">
+<testcase name="Product Browsing &amp; Navigation › View Product Inventory @smoke @regression" classname="e2e\product-browsing\view-inventory.spec.ts" time="2.808">
+</testcase>
+</testsuite>
+<testsuite name="e2e\shopping-cart\add-remove-items.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="8.689" errors="0">
+<testcase name="Shopping Cart Management › Add Single Item to Cart from Inventory @smoke @regression" classname="e2e\shopping-cart\add-remove-items.spec.ts" time="2.8">
+</testcase>
+<testcase name="Shopping Cart Management › Add Multiple Items to Cart @regression" classname="e2e\shopping-cart\add-remove-items.spec.ts" time="2.785">
+</testcase>
+<testcase name="Shopping Cart Management › Remove Item from Cart on Inventory Page @regression" classname="e2e\shopping-cart\add-remove-items.spec.ts" time="3.104">
+</testcase>
+</testsuite>
+<testsuite name="e2e\shopping-cart\cart-page.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="0" time="15.287" errors="0">
+<testcase name="Shopping Cart Management › View Shopping Cart @regression" classname="e2e\shopping-cart\cart-page.spec.ts" time="3.313">
+</testcase>
+<testcase name="Shopping Cart Management › Empty Cart State @regression" classname="e2e\shopping-cart\cart-page.spec.ts" time="2.943">
+</testcase>
+<testcase name="Shopping Cart Management › Remove Item from Cart Page @regression" classname="e2e\shopping-cart\cart-page.spec.ts" time="2.996">
+</testcase>
+<testcase name="Shopping Cart Management › Continue Shopping from Cart @regression" classname="e2e\shopping-cart\cart-page.spec.ts" time="2.811">
+</testcase>
+<testcase name="Shopping Cart Management › Navigate to Cart via Product Link @regression" classname="e2e\shopping-cart\cart-page.spec.ts" time="3.224">
+</testcase>
+</testsuite>
+<testsuite name="e2e\shopping-cart\product-detail-cart.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="2" failures="0" skipped="0" time="6.532" errors="0">
+<testcase name="Shopping Cart Management › Add Item from Product Detail Page @regression" classname="e2e\shopping-cart\product-detail-cart.spec.ts" time="3.192">
+</testcase>
+<testcase name="Shopping Cart Management › Remove Item from Product Detail Page @regression" classname="e2e\shopping-cart\product-detail-cart.spec.ts" time="3.34">
+</testcase>
+</testsuite>
+<testsuite name="network\inventory-maintenance.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.931" errors="0">
+<testcase name="Network resilience - inventory maintenance › shows maintenance page when inventory is under maintenance @network @regression" classname="network\inventory-maintenance.spec.ts" time="0.931">
+</testcase>
+</testsuite>
+<testsuite name="network\network-mocking.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="2" failures="0" skipped="0" time="6.606" errors="0">
+<testcase name="Network Error Handling › handles inventory API failure gracefully with error message and fallback @network @error-handling @regression" classname="network\network-mocking.spec.ts" time="3.509">
+</testcase>
+<testcase name="Network Error Handling › shows custom error banner when critical API fails @network @error-handling @regression" classname="network\network-mocking.spec.ts" time="3.097">
+</testcase>
+</testsuite>
+<testsuite name="security\access-control.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="0" time="10.656" errors="0">
+<testcase name="Broken Access Control › Direct URL Access Without Authentication - Inventory @security" classname="security\access-control.spec.ts" time="1.974">
+</testcase>
+<testcase name="Broken Access Control › Cart Access Without Authentication @security" classname="security\access-control.spec.ts" time="1.881">
+</testcase>
+<testcase name="Broken Access Control › Checkout Access Without Authentication @security" classname="security\access-control.spec.ts" time="1.902">
+</testcase>
+<testcase name="Broken Access Control › Session Cookie Manipulation @security" classname="security\access-control.spec.ts" time="2.335">
+</testcase>
+<testcase name="Broken Access Control › Horizontal Privilege Escalation @security" classname="security\access-control.spec.ts" time="2.564">
+</testcase>
+</testsuite>
+<testsuite name="security\authentication-security.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="0" time="15.377" errors="0">
+<testcase name="Authentication Security › Autocomplete Attribute Check @security" classname="security\authentication-security.spec.ts" time="1.986">
+</testcase>
+<testcase name="Authentication Security › Password Field Type Check @security" classname="security\authentication-security.spec.ts" time="1.587">
+</testcase>
+<testcase name="Authentication Security › Form Method Security @security" classname="security\authentication-security.spec.ts" time="2.62">
+</testcase>
+<testcase name="Authentication Security › Brute Force Protection @security" classname="security\authentication-security.spec.ts" time="6.77">
+</testcase>
+<testcase name="Authentication Security › Maximum Length Validation - Login Fields @security" classname="security\authentication-security.spec.ts" time="2.414">
+</testcase>
+</testsuite>
+<testsuite name="security\input-validation.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="4" failures="0" skipped="0" time="13.545" errors="0">
+<testcase name="Input Validation › Special Characters in Checkout Fields @security" classname="security\input-validation.spec.ts" time="3.329">
+</testcase>
+<testcase name="Input Validation › Empty String and Whitespace Validation @security" classname="security\input-validation.spec.ts" time="2.642">
+</testcase>
+<testcase name="Input Validation › Null Byte Injection @security" classname="security\input-validation.spec.ts" time="3.785">
+</testcase>
+<testcase name="Input Validation › Very Long Input Strings in Checkout @security" classname="security\input-validation.spec.ts" time="3.789">
+</testcase>
+</testsuite>
+<testsuite name="security\security-misconfiguration.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="5" failures="0" skipped="0" time="11.924" errors="0">
+<testcase name="Security Misconfiguration › HTTPS Enforcement @security" classname="security\security-misconfiguration.spec.ts" time="2.486">
+</testcase>
+<testcase name="Security Misconfiguration › Security Headers Check @security" classname="security\security-misconfiguration.spec.ts" time="2.919">
+</testcase>
+<testcase name="Security Misconfiguration › Cookie Security Attributes @security" classname="security\security-misconfiguration.spec.ts" time="3.114">
+</testcase>
+<testcase name="Security Misconfiguration › Error Message Information Disclosure @security" classname="security\security-misconfiguration.spec.ts" time="1.58">
+</testcase>
+<testcase name="Security Misconfiguration › Client-Side Credential Exposure @security" classname="security\security-misconfiguration.spec.ts" time="1.825">
+</testcase>
+</testsuite>
+<testsuite name="security\session-management.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="16.014" errors="0">
+<testcase name="Session Management › Session Fixation @security" classname="security\session-management.spec.ts" time="6.406">
+</testcase>
+<testcase name="Session Management › Logout Session Termination @security" classname="security\session-management.spec.ts" time="3.59">
+</testcase>
+<testcase name="Session Management › Concurrent Session Handling @security" classname="security\session-management.spec.ts" time="6.018">
+</testcase>
+</testsuite>
+<testsuite name="security\sql-injection.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="4" failures="0" skipped="0" time="9.581" errors="0">
+<testcase name="SQL Injection Testing › SQL Injection in Login Form - Username Field @security" classname="security\sql-injection.spec.ts" time="1.935">
+</testcase>
+<testcase name="SQL Injection Testing › SQL Injection with UNION Attack @security" classname="security\sql-injection.spec.ts" time="3.259">
+</testcase>
+<testcase name="SQL Injection Testing › SQL Injection with Comment Sequences @security" classname="security\sql-injection.spec.ts" time="2.213">
+</testcase>
+<testcase name="SQL Injection Testing › SQL Injection with Semicolon and DROP TABLE @security" classname="security\sql-injection.spec.ts" time="2.174">
+</testcase>
+</testsuite>
+<testsuite name="security\xss-testing.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="4" failures="0" skipped="0" time="10.793" errors="0">
+<testcase name="Cross-Site Scripting (XSS) Testing › Reflected XSS in Login Form @security" classname="security\xss-testing.spec.ts" time="2.462">
+</testcase>
+<testcase name="Cross-Site Scripting (XSS) Testing › XSS with Image Tag in Login @security" classname="security\xss-testing.spec.ts" time="2.863">
+</testcase>
+<testcase name="Cross-Site Scripting (XSS) Testing › XSS in Checkout Form - First Name @security" classname="security\xss-testing.spec.ts" time="2.891">
+</testcase>
+<testcase name="Cross-Site Scripting (XSS) Testing › XSS with Event Handlers in Checkout @security" classname="security\xss-testing.spec.ts" time="2.577">
+</testcase>
+</testsuite>
+<testsuite name="seed.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.174" errors="0">
+<testcase name="Seed Test › should successfully login and view inventory @smoke" classname="seed.spec.ts" time="2.174">
+</testcase>
+</testsuite>
+<testsuite name="seo\seo-basic-metadata.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="3" failures="0" skipped="0" time="14.07" errors="0">
+<testcase name="SEO Basic Tests › Login Page SEO Metadata" classname="seo\seo-basic-metadata.spec.ts" time="6.259">
+</testcase>
+<testcase name="SEO Basic Tests › Inventory Page SEO Metadata @seo" classname="seo\seo-basic-metadata.spec.ts" time="6.743">
+</testcase>
+<testcase name="SEO Basic Tests › Cart Page SEO Metadata Consistency @seo" classname="seo\seo-basic-metadata.spec.ts" time="1.068">
+</testcase>
+</testsuite>
+<testsuite name="visual\desktop-view.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.852" errors="0">
+<testcase name="Visual Testing › Desktop View (1920x1080) @visual" classname="visual\desktop-view.spec.ts" time="4.852">
+</testcase>
+</testsuite>
+<testsuite name="visual\mobile-view.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.78" errors="0">
+<testcase name="Visual Testing › Mobile View (375x667 - iPhone SE) @visual" classname="visual\mobile-view.spec.ts" time="3.78">
+</testcase>
+</testsuite>
+<testsuite name="visual\tablet-view.spec.ts" timestamp="2025-12-08T15:32:59.604Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.771" errors="0">
+<testcase name="Visual Testing › Tablet View (768x1024) @visual" classname="visual\tablet-view.spec.ts" time="2.771">
+</testcase>
+</testsuite>
+</testsuites>
