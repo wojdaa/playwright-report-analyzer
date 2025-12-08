@@ -1,0 +1,6 @@
+# No external dependencies required for core XML/CSV parsing.
+
+# Planned packages (for future extensions):
+# jinja2      # HTML report rendering
+# openai      # AI-generated summaries (Week 6)
+# rich        # nicer CLI output (optional)
