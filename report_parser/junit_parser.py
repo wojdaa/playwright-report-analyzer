@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
-from typing import List, Literal
+from typing import Literal
 
 Status = Literal["passed", "failed", "skipped"]
 
@@ -19,14 +19,14 @@ class JUnitSummary:
   passed: int
   failed: int
   skipped: int
-  tests: List[TestCaseResult]
+  tests: list[TestCaseResult]
 
 def parse_junit_report(file_path: str) -> JUnitSummary:
   """Parse a JUnit XML file and return a summary of test results."""
   tree = ET.parse(file_path)
   root = tree.getroot()
 
-  tests: List[TestCaseResult] = []
+  tests: list[TestCaseResult] = []
 
   # Playwright can wrap testcases in <testsuite> or <testsuites>
   # We don't care about the hierarchy, just iterate over all <testcase> elements

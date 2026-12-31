@@ -1,14 +1,13 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from typing import Dict, List
 
 from report_parser.junit_parser import JUnitSummary, TestCaseResult
 
 
-def detect_flaky_tests(summary: JUnitSummary) -> List[Dict]:
+def detect_flaky_tests(summary: JUnitSummary) -> list[dict]:
     """Return tests that appear multiple times with different statuses."""
-    by_name: Dict[str, List[TestCaseResult]] = defaultdict(list)
+    by_name: dict[str, list[TestCaseResult]] = defaultdict(list)
 
     for t in summary.tests:
         by_name[t.name].append(t)
