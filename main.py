@@ -1,6 +1,8 @@
 from __future__ import annotations
 from report_writter import write_csv
 from analyzer.flakiness_detector import detect_flaky_tests
+from report_json_writer import write_json
+from report_html_writer import write_html
 
 import argparse
 from pathlib import Path
@@ -54,6 +56,11 @@ def main() -> None:
     summary = parse_junit_report(str(report_path))
     print_summary(summary)
     csv_path = write_csv(summary)
+    print(f"CSV report written to: {csv_path}")
+    json_path = write_json(summary)
+    print(f"JSON report written to: {json_path}")
+    html_path = write_html(summary)
+    print(f"HTML report written to: {html_path}")
     flaky = detect_flaky_tests(summary)
     if not flaky:
         print("No flaky tests detected in this run.")
@@ -61,8 +68,6 @@ def main() -> None:
         print("\n=== Flaky tests detected ===")
         for item in flaky:
             print(f"- {item['name']} (statuses: {', '.join(item['statuses'])})")
-
-    print(f"CSV report written to: {csv_path}\n")
 
 if __name__ == "__main__":
     main()
